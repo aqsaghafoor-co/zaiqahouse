@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zaiqa House - Royal Kitchen</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body{
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+section{
+padding:100px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-weight:700;
+}
+
+.gold-line{
+width:70px;
+height:3px;
+background:#c9a227;
+margin:15px auto;
+}
+
+/* NAVBAR */
+/* =========================
+   NAVBAR STYLING
+========================= */
+header {
+    background: #ffffff;
+    padding: 15px 60px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #c6a75e;
+    font-size: 24px;
+    font-weight: 600;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* Golden underline hover effect */
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: #c6a75e;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #c6a75e;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+/* HERO */
+.hero{
+height:100vh;
+background:url('images/hero-jpg.webp') center/cover no-repeat;
+position:relative;
+color:#fff;
+display:flex;
+align-items:center;
+text-align:center;
+}
+
+.hero::before{
+content:'';
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:700;
+}
+
+.btn-gold{
+background:#c9a227;
+color:#fff;
+padding:12px 30px;
+border-radius:50px;
+border:none;
+transition:.3s;
+}
+
+.btn-gold:hover{
+background:#000;
+color:#c9a227;
+}
+
+/* ABOUT */
+.about-img{
+width:350px;
+border-radius:50%;
+box-shadow:0 20px 50px rgba(0,0,0,0.3);
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+/* COUNTER */
+.counter{
+background:#111;
+color:#fff;
+text-align:center;
+}
+
+.counter h3{
+font-size:40px;
+color:#c9a227;
+}
+
+/* MENU */
+.menu-card{
+border:none;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+transition:.4s;
+}
+
+.menu-card:hover{
+transform:translateY(-10px);
+}
+
+.menu-card img{
+height:220px;
+object-fit:cover;
+}
+
+.price{
+color:#c9a227;
+font-weight:600;
+}
+
+/* RESERVATION */
+.reservation{
+background:#f9f9f9;
+}
+
+.form-control{
+border-radius:50px;
+padding:12px 20px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+background:#fff;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.testimonial img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+}
+
+/* GALLERY */
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.gallery-item {
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:#fff;
+padding:40px 0;
+text-align:center;
+}
+
+.social-icons i{
+margin:10px;
+font-size:20px;
+color:#c9a227;
+cursor:pointer;
+}
+
+/* BACK TO TOP */
+#topBtn{
+position:fixed;
+bottom:30px;
+right:30px;
+background:#c9a227;
+color:#fff;
+border:none;
+padding:10px 15px;
+border-radius:50%;
+display:none;
+}
+
+</style>
+<link rel="stylesheet" href="css/common.css">
+</head>
+
+<body>
+<div class="zh-nav" role="navigation"><a class="zh-logo" href="index.html">Zaiqa House</a><button class="zh-burger" aria-label="Menu" aria-expanded="false">&#9776;</button><div class="zh-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div></div>
+
+<!-- NAVBAR -->
+
+
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-content">
+<h1>Experience Royal Dining</h1>
+<p class="mb-4">Premium Taste • Luxury Ambience • Unforgettable Moments</p>
+<a class="btn btn-gold" href="menu.html">Explore Menu</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-6 text-center">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/chicken-png.webp" class="about-img">
+</div>
+<div class="col-md-6">
+<h2>About Zaiqa House</h2>
+<p>We serve authentic desi & BBQ cuisine with a royal presentation and unforgettable taste.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- COUNTER -->
+<section class="counter">
+<div class="container">
+<div class="row">
+<div class="col-md-3"><h3>1500+</h3><p>Happy Customers</p></div>
+<div class="col-md-3"><h3>50+</h3><p>Expert Chefs</p></div>
+<div class="col-md-3"><h3>100+</h3><p>Menu Items</p></div>
+<div class="col-md-3"><h3>10+</h3><p>Years Experience</p></div>
+</div>
+</div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+<div class="container">
+<div class="section-title">
+<h2>Our Special Menu</h2>
+<div class="gold-line"></div>
+</div>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card menu-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/menu1-jpg.webp" class="card-img-top">
+<div class="card-body text-center">
+<h5>Chicken Biryani</h5>
+<p class="price">Rs 450</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card menu-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/menu2-jpg.webp" class="card-img-top">
+<div class="card-body text-center">
+<h5>BBQ Platter</h5>
+<p class="price">Rs 1200</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card menu-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/menu3-jpg.webp" class="card-img-top">
+<div class="card-body text-center">
+<h5>Special Pizza</h5>
+<p class="price">Rs 900</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation" class="reservation">
+<div class="container text-center">
+<div class="section-title">
+<h2>Book A Table</h2>
+<div class="gold-line"></div>
+</div>
+<form class="row g-3 justify-content-center">
+<div class="col-md-4"><input type="text" class="form-control" placeholder="Your Name"></div>
+<div class="col-md-4"><input type="email" class="form-control" placeholder="Your Email"></div>
+<div class="col-md-4"><input type="date" class="form-control"></div>
+<div class="col-md-4"><input type="time" class="form-control"></div>
+<div class="col-12">
+<button class="btn-gold mt-3">Reserve Now</button>
+</div>
+</form>
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+<div class="container">
+<div class="section-title">
+<h2>What Are They Saying</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="testimonial text-center">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/test1-jpg.webp">
+<p class="mt-3">Best BBQ in Karachi! Taste was unforgettable and ambiance was royal.</p>
+<h5>Ahmed Raza</h5>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+<div class="container">
+<div class="section-title">
+<h2>Gallery</h2>
+<div class="gold-line"></div>
+</div>
+<div class="row g-3">
+<div class="col-md-4"> <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/gallery-png.webp" class="img-fluid"></div>
+<div class="col-md-4"> <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/gallery1-png.webp" class="img-fluid"></div>
+<div class="col-md-4"> <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/gallery2-png.webp" class="img-fluid"></div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+
+<button id="topBtn"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+let btn=document.getElementById("topBtn");
+window.onscroll=function(){
+if(document.documentElement.scrollTop>300){
+btn.style.display="block";
+}else{
+btn.style.display="none";
+}
+};
+btn.onclick=function(){
+window.scrollTo({top:0,behavior:'smooth'});
+};
+</script>
+
+<div class="zh-foot" role="contentinfo"><div class="zh-logo">Zaiqa House</div><p>Premium taste, royal experience</p><div class="zh-flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><p>&copy; 2026 Zaiqa House. All rights reserved.</p></div>
+<script src="js/common.js" defer></script>
+</body>
+</html>

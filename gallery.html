@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Gallery | Luxury Restaurant</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f5f1ea;
+    color:#2c2c2c;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:60vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('images/gall-png.webp')
+    center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* MAIN SECTION */
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+/* FILTER BUTTONS */
+
+.filters{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.filters button{
+    background:#8b5e3c;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin:5px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:14px;
+}
+
+.filters button:hover,
+.filters button.active{
+    background:#6f472d;
+}
+
+/* GRID */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery-item{
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+    cursor:pointer;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.1);
+}
+
+/* LIGHTBOX */
+
+.lightbox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:80%;
+    border-radius:10px;
+}
+
+.lightbox span{
+    position:absolute;
+    top:30px;
+    right:40px;
+    font-size:40px;
+    color:white;
+    cursor:pointer;
+}
+
+/* CTA SECTION */
+
+.cta{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.cta h2{
+    font-family:'Playfair Display', serif;
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.cta button{
+    background:#8b5e3c;
+    border:none;
+    padding:15px 30px;
+    color:white;
+    font-size:16px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cta button:hover{
+    background:#6f472d;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:36px;
+    }
+}
+
+</style>
+<link rel="stylesheet" href="css/common.css">
+</head>
+<body>
+<div class="zh-nav" role="navigation"><a class="zh-logo" href="index.html">Zaiqa House</a><button class="zh-burger" aria-label="Menu" aria-expanded="false">&#9776;</button><div class="zh-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div></div>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Our Gallery</h1>
+        <p>A glimpse into our fine dining experience and elegant ambiance.</p>
+    </div>
+</section>
+
+<!-- MAIN -->
+<div class="container">
+
+    <!-- FILTERS -->
+    <div class="filters">
+        <button class="active" onclick="filterSelection('all')">All</button>
+        <button onclick="filterSelection('food')">Food</button>
+        <button onclick="filterSelection('interior')">Interior</button>
+        <button onclick="filterSelection('events')">Events</button>
+        <button onclick="filterSelection('drinks')">Drinks</button>
+    </div>
+
+    <!-- GALLERY GRID -->
+    <div class="gallery">
+
+        <!-- FOOD -->
+        <div class="gallery-item food">
+             <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/food-png.webp" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="gallery-item food">
+             <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/food2-png.webp" onclick="openLightbox(this.src)">
+        </div>
+
+        <!-- INTERIOR -->
+        <div class="gallery-item interior">
+             <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/interior-png.webp" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="gallery-item interior">
+             <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/interior1-npg-jpg.webp" onclick="openLightbox(this.src)">
+        </div>
+
+        <!-- EVENTS -->
+        <div class="gallery-item events">
+             <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/event-png.webp" onclick="openLightbox(this.src)">
+        </div>
+
+        <!-- DRINKS -->
+        <div class="gallery-item drinks">
+             <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/drinks-png.webp" onclick="openLightbox(this.src)">
+        </div>
+
+    </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <span onclick="closeLightbox()">&times;</span>
+     <img alt="Zaiqa House" loading="lazy" decoding="async" id="lightbox-img">
+</div>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Ready to Experience Fine Dining?</h2>
+    <button onclick="window.location.href='reservation.html'">
+        Book Your Table
+    </button>
+</section>
+
+<script>
+
+/* FILTER */
+
+function filterSelection(category){
+    let items=document.getElementsByClassName("gallery-item");
+    let buttons=document.querySelectorAll(".filters button");
+
+    buttons.forEach(btn=>btn.classList.remove("active"));
+    event.target.classList.add("active");
+
+    for(let i=0;i<items.length;i++){
+        if(category=="all"){
+            items[i].style.display="block";
+        }else{
+            if(items[i].classList.contains(category)){
+                items[i].style.display="block";
+            }else{
+                items[i].style.display="none";
+            }
+        }
+    }
+}
+
+/* LIGHTBOX */
+
+function openLightbox(src){
+    document.getElementById("lightbox").style.display="flex";
+    document.getElementById("lightbox-img").src=src;
+}
+
+function closeLightbox(){
+    document.getElementById("lightbox").style.display="none";
+}
+
+</script>
+
+<div class="zh-foot" role="contentinfo"><div class="zh-logo">Zaiqa House</div><p>Premium taste, royal experience</p><div class="zh-flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><p>&copy; 2026 Zaiqa House. All rights reserved.</p></div>
+<script src="js/common.js" defer></script>
+</body>
+</html>

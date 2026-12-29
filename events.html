@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private Events | Zaiqa House</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome (Thin Professional Icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+:root{
+  --gold:#c8a54b;
+  --black:#111;
+  --text:#333;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#ffffff;
+  color:var(--text);
+  line-height:1.7;
+}
+
+/* HERO */
+
+.hero{
+  height:65vh;
+  background: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+url("images/events-png.webp") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+  padding:20px;
+  animation:fadeIn 1.2s ease;
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:48px;
+  letter-spacing:1px;
+}
+
+.gold-line{
+  width:100px;
+  height:3px;
+  background:var(--gold);
+  margin:20px auto;
+}
+
+.hero p{
+  max-width:650px;
+  margin:auto;
+  font-size:16px;
+  opacity:0.9;
+}
+
+/* SECTION SPACING */
+
+.section{
+  padding:90px 10%;
+}
+
+/* EVENT GRID */
+
+.events-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:35px;
+}
+
+.event-card{
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 15px 40px rgba(0,0,0,0.06);
+  transition:0.4s ease;
+  border-bottom:3px solid transparent;
+}
+
+.event-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.event-content{
+  padding:25px;
+}
+
+.event-content h3{
+  font-family:'Playfair Display',serif;
+  margin-bottom:12px;
+  font-size:20px;
+}
+
+.event-card:hover{
+  transform:translateY(-10px);
+  border-bottom:3px solid var(--gold);
+  box-shadow:0 20px 50px rgba(0,0,0,0.08);
+}
+
+/* WHY SECTION */
+
+.why{
+  text-align:center;
+}
+
+.why h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:60px;
+  font-size:32px;
+}
+
+.why-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+
+.why-box i{
+  font-size:38px;
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+.why-box h3{
+  font-family:'Playfair Display',serif;
+  margin-bottom:10px;
+  font-size:20px;
+}
+
+/* CTA */
+
+.cta{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:90px 20px;
+}
+
+.cta h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:30px;
+  font-size:34px;
+}
+
+.cta button{
+  background:var(--gold);
+  border:none;
+  padding:15px 45px;
+  font-size:15px;
+  font-weight:500;
+  border-radius:5px;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+
+.cta button:hover{
+  background:#a8862e;
+  transform:translateY(-3px);
+}
+
+/* FOOTER */
+
+footer{
+  background:#111;
+  color:#fff;
+  padding:60px 10% 30px;
+}
+
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+  margin-bottom:40px;
+}
+
+footer h4{
+  font-family:'Playfair Display',serif;
+  margin-bottom:15px;
+}
+
+footer a{
+  color:#ccc;
+  text-decoration:none;
+  display:block;
+  margin-bottom:8px;
+  transition:0.3s;
+}
+
+footer a:hover{
+  color:var(--gold);
+}
+
+.copyright{
+  text-align:center;
+  border-top:1px solid #333;
+  padding-top:20px;
+  font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+  .events-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+  .why-grid{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media(max-width:768px){
+  .events-grid{
+    grid-template-columns:1fr;
+  }
+  .why-grid{
+    grid-template-columns:1fr;
+  }
+  .hero h1{
+    font-size:30px;
+  }
+}
+
+/* FADE ANIMATION */
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+<link rel="stylesheet" href="css/common.css">
+</head>
+<body>
+<div class="zh-nav" role="navigation"><a class="zh-logo" href="index.html">Zaiqa House</a><button class="zh-burger" aria-label="Menu" aria-expanded="false">&#9776;</button><div class="zh-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Private Events & Celebrations</h1>
+    <div class="gold-line"></div>
+    <p>Host unforgettable celebrations in an elegant fine-dining atmosphere designed for luxury, warmth, and exceptional service.</p>
+  </div>
+</section>
+
+<!-- EVENT TYPES -->
+<section class="section">
+  <div class="events-grid">
+
+    <div class="event-card">
+       <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/birthday-celebrations-png.webp">
+      <div class="event-content">
+        <h3>Birthday Celebrations</h3>
+        <p>Celebrate your milestone moments with personalized décor and curated menus.</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+       <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/coparate-png.webp">
+      <div class="event-content">
+        <h3>Corporate Events</h3>
+        <p>Professional setting ideal for executive meetings and corporate dinners.</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+       <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/nikkah-png.webp">
+      <div class="event-content">
+        <h3>Wedding / Nikah Events</h3>
+        <p>An intimate luxury venue crafted beautifully for your cherished celebrations.</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+       <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/private-png.webp">
+      <div class="event-content">
+        <h3>Private Dining</h3>
+        <p>Exclusive dining rooms offering privacy and refined elegance.</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+       <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/ee-png.webp">
+      <div class="event-content">
+        <h3>Engagement Parties</h3>
+        <p>Celebrate your new beginnings in a warm and sophisticated ambiance.</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+       <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/anniversary-dinners-png.webp">
+      <div class="event-content">
+        <h3>Anniversary Dinners</h3>
+        <p>Create unforgettable memories with romantic fine-dining experiences.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section why">
+  <h2>Why Choose Zaiqa House</h2>
+  <div class="why-grid">
+    <div class="why-box">
+      <i class="fa-solid fa-champagne-glasses"></i>
+      <h3>Elegant Ambiance</h3>
+      <p>Luxury interiors and warm lighting create the perfect upscale atmosphere.</p>
+    </div>
+    <div class="why-box">
+      <i class="fa-solid fa-utensils"></i>
+      <h3>Customized Menus</h3>
+      <p>Chef-crafted menus tailored precisely to your event preferences.</p>
+    </div>
+    <div class="why-box">
+      <i class="fa-solid fa-calendar-check"></i>
+      <h3>Professional Event Management</h3>
+      <p>Dedicated planners ensuring seamless coordination from start to finish.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Let’s Plan Your Perfect Event</h2>
+  <button onclick="window.location.href='reservation.html'">Plan Your Event</button>
+</section>
+
+<!-- FOOTER -->
+
+
+<div class="zh-foot" role="contentinfo"><div class="zh-logo">Zaiqa House</div><p>Premium taste, royal experience</p><div class="zh-flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><p>&copy; 2026 Zaiqa House. All rights reserved.</p></div>
+<script src="js/common.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+html,body{overflow-x:hidden}body{margin:0}
+.zh-nav{position:sticky;top:0;z-index:1500;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 5%;background:#111;font-family:Poppins,sans-serif;box-sizing:border-box;width:100%}
+.zh-logo{color:#c6a75e!important;font:700 24px 'Playfair Display',Georgia,serif;text-decoration:none}
+.zh-links,.zh-flinks{display:flex;flex-wrap:wrap;gap:22px}
+.zh-nav a,.zh-foot a{text-decoration:none;color:#fff;font-size:15px}
+.zh-nav .zh-links a:hover,.zh-nav a[aria-current],.zh-foot a:hover{color:#c6a75e}
+.zh-burger{display:none;background:none;border:1px solid #c6a75e;color:#c6a75e;border-radius:6px;font-size:22px;padding:2px 11px;width:auto;margin:0;cursor:pointer}
+.zh-foot{background:#111;color:#ccc;text-align:center;padding:40px 5%;font-family:Poppins,sans-serif}
+.zh-foot p{margin:10px 0;color:#ccc}.zh-flinks{justify-content:center;margin:18px 0}
+@media(max-width:991px){.zh-burger{display:block}.zh-links{display:none;width:100%;flex-direction:column;gap:14px;padding:8px 0}.zh-nav.open .zh-links{display:flex}}
+img{max-width:100%}iframe{max-width:100%}
+.cart-icon{top:auto!important;bottom:20px;z-index:1400}.cart-box{z-index:2001!important}.cart-overlay{z-index:2000!important}
+@media(max-width:700px){
+h1{font-size:clamp(28px,8vw,40px)!important}
+.hero,.about-hero{height:auto!important;min-height:60vh;padding:60px 16px;box-sizing:border-box}
+form{grid-template-columns:1fr!important}form textarea,form button{grid-column:auto!important}
+.reservation-card{padding:24px 16px!important}
+section{padding-top:50px!important;padding-bottom:50px!important}
+}
+@media(max-width:400px){.cart-box.active{width:100%!important}}
+/* one content width on every page */
+.container,.contact-wrapper,.team-grid,.events-grid,.why-grid{width:92%!important;max-width:1200px!important;margin-left:auto!important;margin-right:auto!important;padding-left:12px!important;padding-right:12px!important;box-sizing:border-box}
+.zh-nav{padding-left:max(4%,calc((100% - 1200px)/2));padding-right:max(4%,calc((100% - 1200px)/2))}
+.container>.row{margin-left:0!important;margin-right:0!important}

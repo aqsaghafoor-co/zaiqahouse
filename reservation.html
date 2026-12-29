@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Your Table | Luxury Restaurant</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#ffffff;
+    color:#2c2c2c;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:70vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('images/hero-jpg.webp')
+    center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:52px;
+    letter-spacing:1px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* FORM SECTION */
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+.reservation-card{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.08);
+    animation: slideUp 1.2s ease;
+}
+
+.reservation-card h2{
+    text-align:center;
+    font-family:'Playfair Display', serif;
+    font-size:36px;
+    margin-bottom:40px;
+    color:#5c3d2e;
+}
+
+form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+form input,
+form select,
+form textarea{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus{
+    border-color:#8b5e3c;
+}
+
+form textarea{
+    grid-column:1/3;
+    resize:none;
+    height:120px;
+}
+
+form button{
+    grid-column:1/3;
+    background:#8b5e3c;
+    color:white;
+    border:none;
+    padding:15px;
+    font-size:16px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#6f472d;
+    transform:translateY(-2px);
+}
+
+.success-message{
+    text-align:center;
+    margin-top:20px;
+    color:green;
+    display:none;
+    font-weight:500;
+}
+
+/* POLICY */
+
+.policy{
+    margin-top:40px;
+    text-align:center;
+    font-size:14px;
+    color:#555;
+}
+
+.policy strong{
+    color:#8b5e3c;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes slideUp{
+    from{
+        transform:translateY(40px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:36px;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    form textarea,
+    form button{
+        grid-column:1/2;
+    }
+
+    .reservation-card{
+        padding:30px;
+    }
+}
+footer{
+    background:#1a1a1a;
+    color:white;
+    padding:50px 20px 20px;
+    margin-top:80px;
+}
+
+.footer-content{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+footer h3{
+    font-family:'Playfair Display', serif;
+    margin-bottom:10px;
+}
+
+footer p{
+    font-size:14px;
+    margin:5px 0;
+    opacity:0.8;
+}
+
+.copyright{
+    text-align:center;
+    margin-top:30px;
+    font-size:13px;
+    opacity:0.6;
+}
+</style>
+<link rel="stylesheet" href="css/common.css">
+</head>
+<body>
+<div class="zh-nav" role="navigation"><a class="zh-logo" href="index.html">Zaiqa House</a><button class="zh-burger" aria-label="Menu" aria-expanded="false">&#9776;</button><div class="zh-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div></div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Book Your Table</h1>
+        <p>Experience fine dining with warm ambiance and exceptional taste.</p>
+    </div>
+</section>
+
+<!-- FORM SECTION -->
+<div class="container">
+    <div class="reservation-card">
+
+        <h2>Reserve Your Experience</h2>
+
+        <form action="mailto:info@yourrestaurant.com" method="post" enctype="text/plain" onsubmit="showSuccess(event)">
+
+            <input type="text" name="Full Name" placeholder="Full Name" required>
+            <input type="email" name="Email" placeholder="Email Address" required>
+
+            <input type="tel" name="Phone" placeholder="Phone Number" required>
+
+            <select name="Guests" required>
+                <option value="">Number of Guests</option>
+                <option>1 Person</option>
+                <option>2 People</option>
+                <option>3 People</option>
+                <option>4 People</option>
+                <option>5+ People</option>
+            </select>
+
+            <input type="date" name="Date" required>
+            <input type="time" name="Time" required>
+
+            <textarea name="Special Requests" placeholder="Special Requests (Optional)"></textarea>
+
+            <button type="submit">Confirm Reservation</button>
+
+        </form>
+
+        <div class="success-message" id="successMsg">
+            Your reservation request has been sent successfully!
+        </div>
+
+        <div class="policy">
+            <p>We will confirm your reservation within <strong>1 hour</strong>.</p>
+            <p>For urgent bookings call us at <strong>+92 300 1234567</strong></p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function showSuccess(event){
+    event.preventDefault();
+    document.getElementById("successMsg").style.display="block";
+    setTimeout(function(){
+        document.querySelector("form").reset();
+    },1000);
+}
+</script>
+
+<div class="zh-foot" role="contentinfo"><div class="zh-logo">Zaiqa House</div><p>Premium taste, royal experience</p><div class="zh-flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><p>&copy; 2026 Zaiqa House. All rights reserved.</p></div>
+<script src="js/common.js" defer></script>
+</body>
+</html>

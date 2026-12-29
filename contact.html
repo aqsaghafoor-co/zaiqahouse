@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Zaiqa House</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:60vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("images/hero-jpg.webp") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:48px;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* CONTACT SECTION */
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.contact-wrapper{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+/* LEFT INFO */
+
+.contact-info{
+    flex:1;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.contact-info h2{
+    margin-bottom:20px;
+    color:#c59d5f;
+}
+
+.info-item{
+    margin-bottom:20px;
+}
+
+.info-item strong{
+    display:block;
+    margin-bottom:5px;
+}
+
+/* RIGHT FORM */
+
+.contact-form{
+    flex:1;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.contact-form h2{
+    margin-bottom:20px;
+    color:#c59d5f;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    transition:0.3s;
+}
+
+form input:focus,
+form textarea:focus{
+    border-color:#c59d5f;
+}
+
+form button{
+    background:#c59d5f;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#a17c3d;
+}
+
+/* MAP */
+
+.map{
+    margin-top:60px;
+}
+
+.map iframe{
+    width:100%;
+    height:350px;
+    border-radius:15px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+    .contact-wrapper{
+        flex-direction:column;
+    }
+}
+
+</style>
+<link rel="stylesheet" href="css/common.css">
+</head>
+<body>
+<div class="zh-nav" role="navigation"><a class="zh-logo" href="index.html">Zaiqa House</a><button class="zh-burger" aria-label="Menu" aria-expanded="false">&#9776;</button><div class="zh-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div></div>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Contact Zaiqa House</h1>
+        <p>We’d love to hear from you. Reserve your table today!</p>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<div class="container">
+    <div class="contact-wrapper">
+
+        <!-- INFO -->
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+
+            <div class="info-item">
+                <strong>Address:</strong>
+                123 Food Street, Clifton Block 5, Karachi
+            </div>
+
+            <div class="info-item">
+                <strong>Phone:</strong>
+                +92 300 1234567
+            </div>
+
+            <div class="info-item">
+                <strong>Email:</strong>
+                info@zaikahouse.com
+            </div>
+
+            <div class="info-item">
+                <strong>Opening Hours:</strong>
+                Mon – Sun: 12:00 PM – 12:00 AM
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="contact-form">
+            <h2>Send Message</h2>
+
+            <form onsubmit="return validateForm()">
+                <input type="text" id="name" placeholder="Full Name">
+                <input type="email" id="email" placeholder="Email Address">
+                <input type="text" id="subject" placeholder="Subject">
+                <textarea rows="5" id="message" placeholder="Your Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- MAP -->
+    <div class="map">
+        <iframe 
+        src="https://maps.google.com/maps?q=karachi&t=&z=13&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+    </div>
+</div>
+
+
+
+<script>
+function validateForm(){
+    let name=document.getElementById("name").value;
+    let email=document.getElementById("email").value;
+    let message=document.getElementById("message").value;
+
+    if(name=="" || email=="" || message==""){
+        alert("Please fill all required fields!");
+        return false;
+    }
+    alert("Message Sent Successfully!");
+    return true;
+}
+</script>
+
+<div class="zh-foot" role="contentinfo"><div class="zh-logo">Zaiqa House</div><p>Premium taste, royal experience</p><div class="zh-flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><p>&copy; 2026 Zaiqa House. All rights reserved.</p></div>
+<script src="js/common.js" defer></script>
+</body>
+</html>

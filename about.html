@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Zaiqa House</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f8f6f1;
+overflow-x:hidden;
+}
+
+/* NAVBAR MATCH */
+.navbar{
+background:#000;
+}
+.navbar-brand{
+color:#c59d5f !important;
+font-weight:600;
+}
+.nav-link{
+color:white !important;
+margin-left:20px;
+}
+.nav-link:hover{
+color:#c59d5f !important;
+}
+
+/* HERO */
+.about-hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1600") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+.about-hero h1{
+font-size:60px;
+font-weight:700;
+animation:fadeDown 1s ease;
+}
+.gold{color:#c59d5f;}
+
+.section-title{
+font-size:40px;
+font-weight:700;
+margin-bottom:25px;
+}
+
+/* STORY */
+.story-img{
+border-radius:25px;
+box-shadow:0 20px 50px rgba(0,0,0,.2);
+transition:.4s;
+}
+.story-img:hover{
+transform:scale(1.05);
+}
+
+/* STATS */
+.stats{
+background:#000;
+color:white;
+padding:60px 0;
+}
+.stat-box h3{
+color:#c59d5f;
+font-weight:700;
+}
+
+/* TIMELINE */
+.timeline{
+position:relative;
+padding-left:40px;
+}
+.timeline::before{
+content:'';
+position:absolute;
+left:15px;
+top:0;
+width:3px;
+height:100%;
+background:#c59d5f;
+}
+.timeline-item{
+margin-bottom:40px;
+position:relative;
+}
+.timeline-item::before{
+content:'';
+position:absolute;
+left:-27px;
+top:5px;
+width:15px;
+height:15px;
+background:#c59d5f;
+border-radius:50%;
+}
+
+/* PARALLAX */
+.parallax{
+height:350px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1541542684-4a9d3f27b5e8?q=80&w=1600") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+/* TEAM */
+.team-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+transition:.4s;
+}
+.team-card:hover{
+transform:translateY(-10px);
+}
+.team-card img{
+height:320px;
+object-fit:cover;
+width:100%;
+}
+
+/* TESTIMONIAL */
+.testimonial-card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+text-align:center;
+}
+.testimonial-card img{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+/* CTA */
+.cta{
+background:#c59d5f;
+color:white;
+padding:70px 0;
+text-align:center;
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-40px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+</style>
+<link rel="stylesheet" href="css/common.css">
+</head>
+
+<body>
+<div class="zh-nav" role="navigation"><a class="zh-logo" href="index.html">Zaiqa House</a><button class="zh-burger" aria-label="Menu" aria-expanded="false">&#9776;</button><div class="zh-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div></div>
+
+<!-- NAVBAR -->
+
+
+<!-- HERO -->
+<section class="about-hero">
+<div>
+<h1>Discover <span class="gold">Our Story</span></h1>
+<p>Where Authentic Taste Meets Royal Hospitality</p>
+</div>
+</section>
+
+<!-- STORY -->
+<section class="py-5">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200" class="img-fluid story-img">
+</div>
+
+<div class="col-lg-6">
+<h2 class="section-title">Our Beginning</h2>
+<p>Zaiqa House started with a dream to bring authentic Pakistani flavors into a modern royal dining experience.</p>
+<p>We blend traditional spices, slow-cooked recipes, and elegant presentation to create unforgettable moments.</p>
+<p>From family dinners to corporate events, we serve excellence on every plate.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- STATS -->
+<section class="stats text-center">
+<div class="container">
+<div class="row">
+<div class="col-md-3 stat-box">
+<h3>1500+</h3>
+<p>Happy Customers</p>
+</div>
+<div class="col-md-3 stat-box">
+<h3>50+</h3>
+<p>Expert Chefs</p>
+</div>
+<div class="col-md-3 stat-box">
+<h3>100+</h3>
+<p>Menu Items</p>
+</div>
+<div class="col-md-3 stat-box">
+<h3>10+</h3>
+<p>Years Experience</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section class="py-5 bg-light">
+<div class="container">
+<h2 class="section-title text-center mb-5">Our Journey</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h5>2010 - Foundation</h5>
+<p>Started as a small family kitchen.</p>
+</div>
+<div class="timeline-item">
+<h5>2015 - Expansion</h5>
+<p>Introduced premium dining experience.</p>
+</div>
+<div class="timeline-item">
+<h5>2020 - Award Winning</h5>
+<p>Recognized for excellence in taste.</p>
+</div>
+<div class="timeline-item">
+<h5>2024 - Royal Brand</h5>
+<p>Serving thousands of happy customers yearly.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PARALLAX -->
+<section class="parallax">
+<h2>Authentic Flavors • Premium Ambiance • Royal Experience</h2>
+</section>
+
+<!-- TEAM -->
+<section class="py-5">
+<div class="container">
+<h2 class="section-title text-center mb-5">Meet Our Culinary Experts</h2>
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<div class="team-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/chef1-jpg.webp">
+<div class="p-4 text-center">
+<h5>Chef Ahmed</h5>
+<p>Mughlai Specialist</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="team-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/chef6-jpg.webp">
+<div class="p-4 text-center">
+<h5>Chef Usman</h5>
+<p>BBQ Master</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="team-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/chef7-jpg.webp">
+<div class="p-4 text-center">
+<h5>Chef Ali</h5>
+<p>Italian Cuisine Expert</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-5 bg-light">
+<div class="container">
+<h2 class="section-title text-center mb-5">What Our Customers Say</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="testimonial-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/test1-jpg.webp">
+<p>"Best BBQ in Karachi! Ambiance was royal and service outstanding."</p>
+<strong>Ahmed Raza</strong>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/test2-png.webp">
+<p>"Absolutely loved the biryani and the elegant interior design."</p>
+<strong>Sara Khan</strong>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial-card">
+ <img alt="Zaiqa House" loading="lazy" decoding="async" src="images/test3-png.webp">
+<p>"Perfect place for family dinners. Highly recommended!"</p>
+<strong>Usman Ali</strong>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<div class="container">
+<h2>Experience Royal Dining Today</h2>
+<p>Reserve your table and enjoy the premium taste.</p>
+<a href="index.html#book" class="btn btn-dark mt-3">Book Now</a>
+</div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="zh-foot" role="contentinfo"><div class="zh-logo">Zaiqa House</div><p>Premium taste, royal experience</p><div class="zh-flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="events.html">Events</a><a href="chefs.html">Chefs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><p>&copy; 2026 Zaiqa House. All rights reserved.</p></div>
+<script src="js/common.js" defer></script>
+</body>
+</html>
